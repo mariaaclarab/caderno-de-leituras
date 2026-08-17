@@ -1,0 +1,6 @@
+# Ferramentas locais
+.freebuff/
+
+# Sistema
+.DS_Store
+Thumbs.db

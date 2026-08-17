@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caderno de Leituras</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+</head>
+<body>
+    <header class="hero" id="home">
+        <nav class="navbar">
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <div class="search-container">
+                <input type="text" placeholder="Digite aqui..." class="search-input">
+                <button class="search-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="menu-sidebar">
+            <label for="menu-toggle" class="close-menu">&times;</label>
+            <h1 class="menu">MENU</h1>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contato">Contatos</a></li>
+            </ul>
+        </nav>  
+        <img src="imgs/caderno_de_leituras.png" alt="caderno de leituras" class="logo"> 
+        <div class="linha-decorativa"></div>
+        <h2 class="welcome">
+             Bem-vinda ao Caderno de Leituras, um espaço dedicado a quem ama mergulhar em histórias.
+        </h2>
+        <p class="desc">
+            Aqui, o universo dos livros é explorado em sua totalidade, mas de forma íntima e pessoal. Cada review é o seu registro pessoal das emoções, reflexões e belezas encontradas nas páginas. Não nos limitamos a julgar: nós revisitamos a jornada.
+        </p>
+    </header>
+    <main class="cards" id="reviews">    
+        <div class="card1">
+            <img src="imgs/livro1.webp" alt="1livro" class="livro1">
+            <h3 class="titulo1">Para Todos Os Garotos Que Já Amei</h3>
+            <p class="autor1">Jenny Han</p>
+            <button class="butao1" onclick="abrirReview('garotos1')">Ver Review</button>
+        </div>
+
+        <div class="card2">
+            <img src="imgs/livro2.webp" alt="2livro" class="livro2">
+            <h3 class="titulo2">P.s.: Ainda Amo Você</h3>
+            <p class="autor2"> Jenny Han</p>
+            <button class="butao2" onclick="abrirReview('garotos2')">Ver Review</button>
+        </div>
+        
+        <div class="card3">
+            <img src="imgs/livro3.webp" alt="3livro" class="livro3">
+            <h3 class="titulo3"> Agora e Pra Sempre, Lara Jean</h3>
+            <p class="autor3"> Jenny Han</p>
+            <button class="butao3" onclick="abrirReview('garotos3')">Ver Review</button>
+
+        </div>
+
+        <div class="card4">
+            <img src="imgs/livro4.webp" alt="4livro" class="livro4">
+            <h3 class="titulo4"> Diario de Uma Princesa</h3>
+            <p class="autor4"> Meg Cabot</p>
+            <button class="butao4" onclick="abrirReview('livro4')">Ver Review</button>
+        </div>
+
+        <div class="card5">
+            <img src="imgs/livro5.webp" alt="5livro" class="livro5">
+            <h3 class="titulo5">After</h3>
+            <p class="autor5"> Anna Todd</p>
+            <button class="butao5" onclick="abrirReview('livro5')">Ver Review</button>
+        </div>
+
+        <div class="card6">
+            <img src="imgs/livro6.webp" alt="6livro" class="livro6">
+            <h3 class="titulo6">A Cinco Passos de Você</h3>
+            <p class="autor6"> Rachael Lippincott</p>
+            <button class="butao6" onclick="abrirReview('livro6')">Ver Review</button>
+        </div>
+    
+    </main>
+
+    <div class="contatos" id="contato">
+
+        <div class="linha-decorativa"></div>
+    <h2>Contatos</h2>
+    <p>Email: cadernodeleiturasblog@gmail.com</p>
+    <p>Instagram: @cadernodeleituras_blog</p>
+    <p>Telefone: (88) 99678-5432</p>
+    </div>
+
+
+    <footer class="footer">
+        <p>© 2025 Caderno de Leituras. Feito com amor para amantes de livros</p>
+    </footer>
+
+    <div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2 id="modal-title"></h2>
+    <h3 id="modal-author"></h3>
+    <p id="modal-text"></p>
+  </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>
